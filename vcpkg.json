@@ -57,7 +57,7 @@
     "name" : "glfw3",
     "version>=" : "3.5.1"
   }, {
-    "name" : "glad",
-    "version>=" : "0.1.36"
+    "name" : "linmath",
+    "version>=" : "2022-07-30"
   } ]
 }
